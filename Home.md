@@ -10,4 +10,4 @@ Team Members Mohaimin, Amman, Peninah and Pollo
 
 1. [Product Backlog](https://github.com/orgs/CMPUT301F22T29/projects/1)
 2. [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F22T29/Project/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
-3. Objected Oriented Analysis
+3. [Objected Oriented Analysis](https://github.com/CMPUT301F22T29/Project/wiki/Object-Oriented-Analysis)
