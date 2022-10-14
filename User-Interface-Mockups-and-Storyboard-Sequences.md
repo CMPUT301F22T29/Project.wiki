@@ -6,4 +6,4 @@ A Diagrammed layout of your main user interface and major dialogs, with comments
 
 PNG image to view UI Mockup & Storyboard Sequence
 
-![Frame 8599prac](https://user-images.githubusercontent.com/70426448/195927573-7185c5bd-d00b-466c-8606-ab8ef2819c2c.png)
+![UI Mockup   Storyboard Sequence (1)](https://user-images.githubusercontent.com/70426448/195943338-9f6481b3-31df-43e4-9805-8411ddee2bbf.png)
