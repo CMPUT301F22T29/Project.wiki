@@ -1,7 +1,13 @@
 Welcome to the Project wiki!
 Team Members Mohaimin, Amman, Peninah and Pollo
 
+### **Project 1**
+
+1.[CCIDs](https://github.com/CMPUT301F22T29/PAMP-project-1/blob/main/doc/test1.txt)
+
 
 ### **Project 2**
 
 1. [Product Backlog](https://github.com/orgs/CMPUT301F22T29/projects/1)
+2.
+3. Objected Oriented Analysis
