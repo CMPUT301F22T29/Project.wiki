@@ -5,5 +5,6 @@ A Diagrammed layout of your main user interface and major dialogs, with comments
 (https://www.figma.com/file/6L0JJcyL79lqMMlG3r82hW/Subway-Map-Mobile-App-Storyboards-(CSC318)-(Community)?node-id=17%3A28918)
 
 
+PNG image to view UI Mockup & Storyboard Sequence
 
 ![Frame 8599prac](https://user-images.githubusercontent.com/70426448/195927573-7185c5bd-d00b-466c-8606-ab8ef2819c2c.png)
