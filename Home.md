@@ -3,7 +3,7 @@ Team Members Mohaimin, Amman, Peninah and Pollo
 
 ### **Project 1**
 
-1.[CCIDs](https://github.com/CMPUT301F22T29/PAMP-project-1/blob/main/doc/test1.txt)
+1.[CCIDs] (https://github.com/CMPUT301F22T29/PAMP-project-1/blob/main/doc/test1.txt)
 
 
 ### **Project 2**
