@@ -16,8 +16,10 @@ Team Members Mohaimin, Amman, Peninah and Pollo
 
 ### **Project 3(Halway Checkpoint)**
 
-
+1.[Milestone](https://github.com/CMPUT301F22T29/Project/milestone/1)
 5. Objected Oriented Analysis(UML diagram)
 6. [Product Backlog](https://github.com/orgs/CMPUT301F22T29/projects/1)
 
+
 8. [SprintPlanning](https://github.com/CMPUT301F22T29/Project/blob/main/SprintPlanning.pdf)
+
