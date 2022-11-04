@@ -12,3 +12,12 @@ Team Members Mohaimin, Amman, Peninah and Pollo
 2. [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F22T29/Project/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 3. [Objected Oriented Analysis](https://github.com/CMPUT301F22T29/Project/wiki/Object-Oriented-Analysis)
 4. [ToolUse](https://github.com/CMPUT301F22T29/Project/blob/main/TOOL%20USE.pdf)
+
+
+### **Project 3(Halway Checkpoint)**
+
+
+5. Objected Oriented Analysis(UML diagram)
+6. [Product Backlog](https://github.com/orgs/CMPUT301F22T29/projects/1)
+
+8. [SprintPlanning](https://github.com/CMPUT301F22T29/Project/blob/main/SprintPlanning.pdf)
