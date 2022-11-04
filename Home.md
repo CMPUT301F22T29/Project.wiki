@@ -18,7 +18,7 @@ Team Members Mohaimin, Amman, Peninah and Pollo
 
 1.[Milestone](https://github.com/CMPUT301F22T29/Project/milestone/1)
 
-2. Code
+2. [Code](https://github.com/CMPUT301F22T29/Project)
 
 3. [Code Documentation:](https://github.com/CMPUT301F22T29/Project/blob/main/JavaDoc.pdf)
 5. [Object-Oriented Design](https://github.com/CMPUT301F22T29/Project/wiki/UML-diagram)
