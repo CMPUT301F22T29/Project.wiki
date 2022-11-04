@@ -17,7 +17,7 @@ Team Members Mohaimin, Amman, Peninah and Pollo
 ### **Project 3(Halway Checkpoint)**
 
 1.[Milestone](https://github.com/CMPUT301F22T29/Project/milestone/1)
-
+2.Code
 3. [Code Documentation:](https://github.com/CMPUT301F22T29/Project/blob/main/JavaDoc.pdf)
 5. [Object-Oriented Design](https://github.com/CMPUT301F22T29/Project/wiki/UML-diagram)
 6. [Product Backlog](https://github.com/orgs/CMPUT301F22T29/projects/1)
