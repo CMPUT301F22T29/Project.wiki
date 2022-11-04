@@ -22,5 +22,5 @@ Team Members Mohaimin, Amman, Peninah and Pollo
 6. [Product Backlog](https://github.com/orgs/CMPUT301F22T29/projects/1)
 
 
-8. [SprintPlanning](https://github.com/CMPUT301F22T29/Project/blob/main/SprintPlanning.pdf)
+8. [SprintPlanning](https://github.com/CMPUT301F22T29/Project/blob/main/Sprint%20Planning%20and%20Reviews_.pdf)
 
