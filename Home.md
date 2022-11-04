@@ -20,6 +20,6 @@ Team Members Mohaimin, Amman, Peninah and Pollo
 
 5. Object-Oriented Design:
 6. [Product Backlog](https://github.com/orgs/CMPUT301F22T29/projects/1)
-7. [User Interface Mockups and Storyboard Sequences:](https://github.com/CMPUT301F22T29/Project/wiki/UML-diagram)
+7. [User Interface Mockups and Storyboard Sequences:](https://github.com/CMPUT301F22T29/Project/wiki/User-Interface-diagram)
 8. [SprintPlanning](https://github.com/CMPUT301F22T29/Project/blob/main/Sprint%20Planning%20and%20Reviews_.pdf)
 
