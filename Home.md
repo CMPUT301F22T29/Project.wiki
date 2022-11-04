@@ -18,7 +18,7 @@ Team Members Mohaimin, Amman, Peninah and Pollo
 
 1.[Milestone](https://github.com/CMPUT301F22T29/Project/milestone/1)
 
-5. Objected Oriented Analysis(UML diagram)
+5. [Objected Oriented Analysis(UML diagram)](https://github.com/CMPUT301F22T29/Project/wiki/UML-diagram)
 6. [Product Backlog](https://github.com/orgs/CMPUT301F22T29/projects/1)
 
 
