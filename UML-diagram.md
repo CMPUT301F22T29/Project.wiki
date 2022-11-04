@@ -1,1 +1,2 @@
-![UML diagram](https://github.com/CMPUT301F22T29/Project/blob/main/Halfway%20UML%20Final.jpg)
+if image not clear use this link: https://www.figma.com/file/Aq141Ft8JaZFDeUuXJOGSm/Untitled?node-id=0%3A1
+
