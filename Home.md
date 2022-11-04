@@ -18,6 +18,7 @@ Team Members Mohaimin, Amman, Peninah and Pollo
 
 1.[Milestone](https://github.com/CMPUT301F22T29/Project/milestone/1)
 
+3. Code Documentation:
 5. [Object-Oriented Design](https://github.com/CMPUT301F22T29/Project/wiki/UML-diagram)
 6. [Product Backlog](https://github.com/orgs/CMPUT301F22T29/projects/1)
 7. [User Interface Mockups and Storyboard Sequences:](https://github.com/CMPUT301F22T29/Project/wiki/User-Interface-diagram)
