@@ -2,4 +2,4 @@
 
 
 If photo not clear refer to this link
-https://www.figma.com/file/GtjYNNQXXHdQd1YUbrVRpK/Untitled?node-id=0%3A1
+https://www.figma.com/file/GtjYNNQXXHdQd1YUbrVRpK/Untitled?node-id=0%3A1&t=J7WhuzD0A1VveWFE-0
